@@ -12,7 +12,7 @@ Je construis des applications complètes et je les mets en ligne : backend, inte
   <a href="https://rayen-zegnani.vercel.app"><img src="https://img.shields.io/badge/Portfolio-rayen--zegnani.vercel.app-C05621?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://rayen-zegnani.vercel.app/cv.html"><img src="https://img.shields.io/badge/CV-Fran%C3%A7ais-2F5233?style=for-the-badge" alt="CV en français" /></a>
   <a href="https://rayen-zegnani.vercel.app/cv-en.html"><img src="https://img.shields.io/badge/CV-English-8A7B3C?style=for-the-badge" alt="CV in English" /></a>
-  <a href="https://www.linkedin.com/in/zegnani-rayen-425376181"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/rayen-zegnani"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ## Projets
@@ -39,7 +39,7 @@ Je construis des applications complètes et je les mets en ligne : backend, inte
 ## Contact
 
 - Portfolio : https://rayen-zegnani.vercel.app
-- LinkedIn : https://www.linkedin.com/in/zegnani-rayen-425376181
+- LinkedIn : https://www.linkedin.com/in/rayen-zegnani
 - Email : zegnanirayen09@gmail.com
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2F5233,55:8A7B3C,100:C05621&height=100&section=footer" alt="" />
