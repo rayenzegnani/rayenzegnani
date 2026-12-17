@@ -21,7 +21,7 @@ Je construis des applications complètes et je les mets en ligne : backend, inte
 - **[ScrumFlow](https://github.com/omarhabib5/PFEProject)** — plateforme de gestion de projets agile réalisée en PFE chez Poulina Group Holding : sprints, rôles et notifications temps réel. Angular 19, ASP.NET Core 9, Clean Architecture, CQRS/MediatR, SignalR, SQL Server.
 - **Textile TN** — marketplace B2B pour le textile tunisien : demandes de devis, messagerie, abonnements, français/arabe RTL. Next.js, TypeScript, Prisma, PostgreSQL, Redis, Docker. Code privé.
 - **[Faraha Kids](https://baby-shop-sigma.vercel.app)** — boutique en ligne avec suivi de commandes et paiement à la livraison. Angular, Node.js, MongoDB, Flutter.
-- **[Room of Requirement](https://room-of-requirement.app)** — communauté d'étude en équipe : Study Hub, salles Pomodoro, agenda d'événements. React, Vite, PWA ; microservice email Node.js/SMTP de mon côté.
+- **[Room of Requirement](https://room-of-requirement.app)** — communauté d'étude développée en équipe avec Maroua Hattab : Study Hub, salles Pomodoro, agenda d'événements, serveur Discord. React, Vite, PWA.
 - **[ARO / TnChef](https://github.com/rayenzegnani/aro-v.2)** — transforme un repas tunisien en liste de courses chiffrée selon un budget. React, Node.js, MongoDB, service Python/Flask.
 - **[Gestion de service client](https://github.com/rayenzegnani/gestion-service-client)** — clients, appareils, tickets, stock et factures, 3 rôles, notifications email. React, Node.js, Express.
 
